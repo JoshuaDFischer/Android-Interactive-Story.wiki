@@ -1,0 +1,2 @@
+Welcome to the Android-Interactive-Story wiki!
+Created a fun interactive story / Android application based off the writings of my daughter. Once the app started it requested the name from the user, which would be incorporated later in the story. Next it would guide the user through a set of screens with an image and a small part of the plot. The user had the choice on each screen to choose the path of the story. Used XML to ensure consistency within the app. 
